@@ -1,0 +1,9 @@
+target/
+*.class
+*.jar
+.idea/
+*.iml
+.DS_Store
+
+# Не коммитить пароли от БД!
+src/main/resources/application.properties
